@@ -3,7 +3,7 @@ The project will take approximately 4 months from the date of confirmation.
 The timeline and process steps are listed below:
 
 | **Iteration**   | **Tasks** |
-|-----------------|-----------|
+| :-------: | :------- |
 | **Iteration 1** | **1. Collect Requirements**<br>&nbsp;&nbsp;&nbsp;&nbsp;- Gather detailed requirements for all features from clients. |
 |                 | **2. Create mockups for the UI of all pages.** |
 |                 | **3. Design the overall project structure.** |
