@@ -1,6 +1,8 @@
 # B2D Venture Wiki
+
 ## Project Documents
 
+* [Project proposal](https://docs.google.com/document/d/1MAs40DhVM6RL2pBYIp8t1M1CjiZOayyTjrbjMDtL9Po/edit?usp=sharing)
 * [[Vision Statement]]
 * [[Development Plan]]
 * [[Technologies Stack]]
