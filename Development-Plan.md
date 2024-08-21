@@ -2,40 +2,20 @@
 The project will take approximately 4 months from the date of confirmation.
 The timeline and process steps are listed below:
 
-### Iteration 1:
-#### First Step: week 1-2
-1. Collect Requirements
-   - Gather detailed requirements for all features from clients.
-2. UI Mockups
-   - Create mockups for the UI of all pages.
-3. Project Structure
-   - Design the overall project structure.
-4. Documentation
-   - Write essential documents, including:
-      - README
-      - Installation guide
-      - Any other relevant documentation
-
-#### Second Step: week 3-4
-1. Database Design
-   - Design the database schema.
-2. UI Development
-   - Develop UI pages based on the mockups:
-      - Main Page
-      - Business Details Page
-      - Admin Page
-      - Investor History Page
-      - Investment Page
-      - Profile Pages:
-      - Investor Profile
-      - Company Profile
-
-
-## Technology and Tools
-- Typescript programming language
-- Next.js web development framework
-- Neon for database
-- Git for version control
-- Github for source code repository, issue tracking, and automatic testing
-- Github Wiki for project documents
-- Github Project for backlog, task planning, and task boards iteration work management
+| **Iteration**   | **Tasks** |
+|-----------------|-----------|
+| **Iteration 1** | **1. Collect Requirements**<br>&nbsp;&nbsp;&nbsp;&nbsp;- Gather detailed requirements for all features from clients. |
+|                 | **2. Create mockups for the UI of all pages.** |
+|                 | **3. Design the overall project structure.** |
+|                 | **4. Documentation**<br>&nbsp;&nbsp;&nbsp;&nbsp;- Write essential documents, including:<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- README<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Any other relevant documentation |
+|                 | **5. Database Design**<br>&nbsp;&nbsp;&nbsp;&nbsp;- Design the database schema. |
+|                 | **6. UI Development**<br>&nbsp;&nbsp;&nbsp;&nbsp;- Develop UI pages based on the mockups:<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Main Page<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Business Details Page<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Admin Page<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Investment Page<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Profile Pages:<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Investor Profile<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Company Profile |
+| **Iteration 2** | **1. Feature Implementation**<br>&nbsp;&nbsp;&nbsp;&nbsp;- Implement Registration with OAuth.<br>&nbsp;&nbsp;&nbsp;&nbsp;- Develop the Business Details Page.<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Implement company information upload features, including:<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Image upload<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Video upload<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- File upload<br>&nbsp;&nbsp;&nbsp;&nbsp;- Develop the Admin Page and Profile Page.<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Implement investor profile verification:<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Create a system for admin approval of investor profiles.<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Implement company profile verification:<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Create a system for admin approval of company profiles. |
+|                 | **2. Optimize the platform for mobile support.** |
+|                 | **3. Testing**<br>&nbsp;&nbsp;&nbsp;&nbsp;- Test the following features:<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Information upload<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Registration with OAuth<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Admin approval process |
+| **Iteration 3** | **1. Feature Implementation**<br>&nbsp;&nbsp;&nbsp;&nbsp;- Develop the Investment Page.<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Display company name, investment amount, and status. |
+|                 | **2. API Feature Integration:**<br>&nbsp;&nbsp;&nbsp;&nbsp;- Implement meeting functionality.<br>&nbsp;&nbsp;&nbsp;&nbsp;- Implement Gmail communication. |
+|                 | **3. Testing**<br>&nbsp;&nbsp;&nbsp;&nbsp;- Test the following features:<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Investment display (company name, amount, and status).<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Meeting link functionality and connectivity.<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Gmail integration and communication. |
+| **Iteration 4** | **1. Testing, Bug Fixes, and Deployment**<br>&nbsp;&nbsp;&nbsp;&nbsp;- Deploy the platform.<br>&nbsp;&nbsp;&nbsp;&nbsp;- Conduct thorough testing of the platform.<br>&nbsp;&nbsp;&nbsp;&nbsp;- Identify and fix any bugs.<br>&nbsp;&nbsp;&nbsp;&nbsp;- Gather feedback from clients. |
+|                 | **2. Client Feedback and Adjustments**<br>&nbsp;&nbsp;&nbsp;&nbsp;- Make necessary adjustments to the platform based on the feedback. |
+|                 | **3. Write installation guideline** |
