@@ -5,6 +5,7 @@
 | Styling | TailwindCSS | A utility-first CSS framework for creating custom, responsive designs quickly. |
 | Version Control & Project Management | Git/GitHub | A version control system for tracking changes and a platform for collaboration and code management. |
 
-##  Retrospective Meeting
+##  Team Process
 - Sprint Meeting every Monday 7pm.
+- Retrospective Meeting end at the iteration
 - Retrospective report with GitHub Wiki
