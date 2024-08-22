@@ -4,3 +4,7 @@
 | Database | Neon | A serverless Postgres database offering scalable, high-performance data management with easy integration. |
 | Styling | TailwindCSS | A utility-first CSS framework for creating custom, responsive designs quickly. |
 | Version Control & Project Management | Git/GitHub | A version control system for tracking changes and a platform for collaboration and code management. |
+
+##  Retrospective Meeting
+- Sprint Meeting every Monday 7pm.
+- Retrospective report with GitHub Wiki
