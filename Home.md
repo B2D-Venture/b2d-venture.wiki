@@ -7,6 +7,7 @@
 * [[Development Plan]]
 * [[Technologies Stack]]
 * [Use Case](https://docs.google.com/document/d/1IJZAACvxjHQZgglIRknem9ewHMlwE7TEM64nDIAVSCg/edit?usp=sharing)
+* [[Architecture Diagram]]
 * [[Domain Model]]
 * [[Sequence Diagram]]
 * [Mock Up](https://www.figma.com/proto/niq0mPqecLomrswG0pOnzC/collab-1?node-id=0-1&t=2NPx9OMrfrRH2i5C-1)
