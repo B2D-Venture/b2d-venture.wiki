@@ -19,6 +19,9 @@
 * [Iteration 2 Plan](https://github.com/orgs/B2D-Venture/projects/7/views/3)
 * [Iteration 3 Plan](https://github.com/orgs/B2D-Venture/projects/7/views/7)
 * [Iteration 4 Plan](https://github.com/orgs/B2D-Venture/projects/7/views/8)
+* [Iteration 5 Plan](https://github.com/orgs/B2D-Venture/projects/7/views/10)
+* [Iteration 6 Plan](https://github.com/orgs/B2D-Venture/projects/7/views/11)
+* [Iteration 7 Plan](https://github.com/orgs/B2D-Venture/projects/7/views/12)
 
 ## Retrospective
 
