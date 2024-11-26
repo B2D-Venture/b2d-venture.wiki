@@ -1,4 +1,8 @@
-# B2D Venture Wiki
+# Welcome to B2D Venture Wiki
+<img width="1440" alt="image" src="https://github.com/user-attachments/assets/1f19236f-4f81-4f30-a491-f91a79739734">
+
+## Overview
+B2D Venture aims to create a robust online platform designed to connect global investors with Southeast Asia’s companies seeking funding. The platform will facilitate seamless transactions, offer detailed company profiles, and provide administrative oversight.
 
 ## Project Documents
 
@@ -32,4 +36,3 @@
 * [[Iteration 5]]
 * [[Iteration 6]]
 * [[Iteration 7]]
-* [[Iteration 8]]
