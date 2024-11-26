@@ -8,7 +8,6 @@ B2D Venture aims to create a robust online platform designed to connect global i
 
 * [Project proposal](https://docs.google.com/document/d/1MAs40DhVM6RL2pBYIp8t1M1CjiZOayyTjrbjMDtL9Po/edit?usp=sharing)
 * [[Vision Statement]]
-* [[Development Plan]]
 * [[Technologies Stack]]
 * [Use Case](https://docs.google.com/document/d/1IJZAACvxjHQZgglIRknem9ewHMlwE7TEM64nDIAVSCg/edit?usp=sharing)
 * [[Architecture Diagram]]
