@@ -1,1 +1,2 @@
-![Architecture Diagram](https://github.com/user-attachments/assets/1b2df5f4-14db-4ca7-9f14-bbfdb04f7607)
+![Architecture Diagram](https://github.com/user-attachments/assets/8face221-b55d-495c-87ab-e5e9a4cf5639)
+
